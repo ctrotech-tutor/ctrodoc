@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a bug to help us improve
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Steps to reproduce the behavior
+      placeholder: |
+        1. Go to '...'
+        2. Run '....'
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What you expected to happen
+  - type: input
+    id: version
+    attributes:
+      label: CtroDocs version
+      description: What version are you using?
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      description: Which package is affected?
+      options:
+        - "@ctrodoc/core"
+        - "@ctrodoc/ui"
+        - "@ctrodoc/nextjs"
+        - "@ctrodoc/tsdoc"
+        - "create-ctrodoc"

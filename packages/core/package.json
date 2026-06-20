@@ -1,0 +1,44 @@
+{
+  "name": "@ctrodoc/core",
+  "version": "0.1.0",
+  "description": "Content engine for CtroDocs — source API, file reader, navigation, search index",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  },
+  "keywords": [
+    "documentation",
+    "docs",
+    "content",
+    "mdx",
+    "typescript"
+  ],
+  "dependencies": {
+    "gray-matter": "^4.0.3"
+  }
+}
