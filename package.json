@@ -30,7 +30,7 @@
     "node": ">=20"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.0",
+    "@biomejs/biome": "^2.5.3",
     "@types/node": "^26.0.0",
     "husky": "^9.1.7",
     "lint-staged": "^16.4.0",
